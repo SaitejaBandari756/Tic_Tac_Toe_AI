@@ -51,7 +51,7 @@ Tic-Tac-Toe-AI/
 1. Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/SaitejaBandari756/Tic_Tac_Toe_AI
 ```
 
 2. Navigate to the frontend directory:
